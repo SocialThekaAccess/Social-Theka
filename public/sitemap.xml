@@ -74,9 +74,30 @@
   <!-- Blog Pages -->
   <url>
     <loc>https://socialtheka.com/blog</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://socialtheka.com/blog/best-seo-agency-chandigarh</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://socialtheka.com/blog/digital-marketing-course-chandigarh-2026</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://socialtheka.com/blog/whatsapp-scheduled-messages-2026</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 
   <url>

@@ -16,8 +16,32 @@ import DigitalMarketingAgencyImg from '../../assets/Chandigarh Digital Growth Ag
 import BestSocialMediaServicesImg from '../../assets/Best Social Media Marketing Services in Chandigarh for Brands.png';
 import BestSEOServicesImg from '../../assets/Best SEO Services in Chandigarh for Sustainable Business Growth.png';
 import WhatsAppSchedulingImg from '../../assets/WhatsAppschedulingBlog.png';
+import BestSEOAgencyImg from '../../assets/Best SEO Agency in Chandigarh What Google\'s 2026 AI Search Guide Means for Your Website.png';
+import DigitalMarketingCareers2026Img from '../../assets/Digital Marketing Course in Chandigarh A 2026 Learner\'s Guide to Skills, Short-Form Video and Real Projects.png';
 
 const blogPosts = [
+  {
+    id: 15,
+    slug: 'digital-marketing-course-chandigarh-2026',
+    title: 'Digital Marketing Course in Chandigarh: A 2026 Learner\'s Guide to Skills, Short-Form Video and Real Projects',
+    excerpt: 'Planning a digital marketing course in Chandigarh? See what a good institute should teach, how to judge it, and why social media and video editing skills matter in 2026.',
+    category: 'Digital Marketing',
+    readTime: '20 min read',
+    date: 'December 2, 2026',
+    image: DigitalMarketingCareers2026Img,
+    tags: ['Digital Marketing Course', 'Video Editing', 'Career Guide']
+  },
+  {
+    id: 14,
+    slug: 'best-seo-agency-chandigarh',
+    title: 'Best SEO Agency in Chandigarh: What Google\'s 2026 AI Search Guide Means for Your Website',
+    excerpt: 'Choosing the best SEO agency in Chandigarh? Learn what Google\'s 2026 AI search guidance means, which myths to ignore and how SEO and web development must work together.',
+    category: 'SEO Agency',
+    readTime: '18 min read',
+    date: 'December 2, 2026',
+    image: BestSEOAgencyImg,
+    tags: ['SEO Agency', 'Google AI', 'Web Development']
+  },
   {
     id: 13,
     slug: 'whatsapp-scheduled-messages-2026',
