@@ -120,7 +120,7 @@ const DigitalMarketingSkills2027 = () => {
                     Reels, YouTube Shorts and short ads dominate attention on every platform. Brands that once posted static images now ask for three to five videos a week. Marketers who can plan, shoot on a phone, and edit a clean 30-second video are in high demand.
                   </p>
                   <p>
-                    A strong course should teach you the basics of scripting a hook in the first three seconds, editing with tools such as CapCut, Premiere Pro or DaVinci Resolve, adding captions, and choosing trending audio responsibly. These skills can lead to a role at a Video Editing Agency in Chandigarh, an in-house content team, or a freelance career editing for creators and brands.
+                    A strong course should teach you the basics of scripting a hook in the first three seconds, editing with tools such as CapCut, Premiere Pro or DaVinci Resolve, adding captions, and choosing trending audio responsibly. These skills can lead to a role at a <Link to="/blog/video-editing-agency-chandigarh" style={{color: '#e94560', textDecoration: 'underline'}}>Video Editing Agency in Chandigarh</Link>, an in-house content team, or a freelance career editing for creators and brands.
                   </p>
                 </div>
 
@@ -131,7 +131,7 @@ const DigitalMarketingSkills2027 = () => {
                     Posting regularly is easy. Growing an account that brings leads is not. Employers want people who understand content pillars, audience research, community management, collaborations with influencers, and how to measure engagement against business goals.
                   </p>
                   <p>
-                    Agencies that deliver the Best Social Media Marketing Services in Chandigarh hire people who can build a monthly content calendar, explain why a campaign worked or failed, and adapt quickly when a platform changes its algorithm. Ask any course you consider whether you will manage a real or simulated brand account from start to finish.
+                    Agencies that deliver the <Link to="/blog/best-social-media-services-chandigarh" style={{color: '#e94560', textDecoration: 'underline'}}>Best Social Media Marketing Services in Chandigarh</Link> hire people who can build a monthly content calendar, explain why a campaign worked or failed, and adapt quickly when a platform changes its algorithm. Ask any course you consider whether you will manage a real or simulated brand account from start to finish.
                   </p>
                 </div>
 

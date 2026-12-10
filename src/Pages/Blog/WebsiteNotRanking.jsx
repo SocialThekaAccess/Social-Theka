@@ -123,7 +123,7 @@ const WebsiteNotRanking = () => {
                     Most local searches now happen on phones, often on patchy mobile data. If your homepage takes six or seven seconds to load, visitors leave before they see your offer. Google notices that behaviour, and it measures speed directly through Core Web Vitals.
                   </p>
                   <p>
-                    The usual culprits are heavy, uncompressed images, too many plugins, cheap shared hosting, and large sliders on the homepage. A skilled developer can often cut load time in half without changing how the site looks. This is where SEO and development overlap. Working with the Best Web Development Company in Chandigarh means speed is built into the site from day one, instead of patched in later.
+                    The usual culprits are heavy, uncompressed images, too many plugins, cheap shared hosting, and large sliders on the homepage. A skilled developer can often cut load time in half without changing how the site looks. This is where SEO and development overlap. Working with the <Link to="/blog/best-website-development-chandigarh" style={{color: '#e94560', textDecoration: 'underline'}}>Best Web Development Company in Chandigarh</Link> means speed is built into the site from day one, instead of patched in later.
                   </p>
                 </div>
 
@@ -175,7 +175,7 @@ const WebsiteNotRanking = () => {
                     If a visitor needs four clicks to find your main service, Google probably also struggles to understand which pages matter most. Messy menus, orphan pages with no internal links, and broken links all weaken a site.
                   </p>
                   <p>
-                    A clean structure follows a simple logic: home page, then main service categories, then individual service pages, with blog posts linking back to the relevant service. Internal links act like signposts, passing authority from strong pages to newer ones. When we rebuild a site, we often map this structure on paper before a single line of code is written. That planning step is what separates the Best Website Development Company in Chandigarh from a template reseller.
+                    A clean structure follows a simple logic: home page, then main service categories, then individual service pages, with blog posts linking back to the relevant service. Internal links act like signposts, passing authority from strong pages to newer ones. When we rebuild a site, we often map this structure on paper before a single line of code is written. That planning step is what separates the <Link to="/blog/web-development-company-chandigarh" style={{color: '#e94560', textDecoration: 'underline'}}>Best Website Development Company in Chandigarh</Link> from a template reseller.
                   </p>
                 </div>
 
