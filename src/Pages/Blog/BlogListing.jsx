@@ -18,8 +18,32 @@ import BestSEOServicesImg from '../../assets/Best SEO Services in Chandigarh for
 import WhatsAppSchedulingImg from '../../assets/WhatsAppschedulingBlog.png';
 import BestSEOAgencyImg from '../../assets/Best SEO Agency in Chandigarh What Google\'s 2026 AI Search Guide Means for Your Website.png';
 import DigitalMarketingCareers2026Img from '../../assets/Digital Marketing Course in Chandigarh A 2026 Learner\'s Guide to Skills, Short-Form Video and Real Projects.png';
+import WebsiteNotRankingImg from '../../assets/Why Your Website Isn\'t Ranking 9 Fixes Used by the Best SEO Services in Chandigarh.png';
+import DigitalMarketingSkills2027Img from '../../assets/Digital Marketing Course in Chandigarh.png';
 
 const blogPosts = [
+  {
+    id: 17,
+    slug: 'digital-marketing-skills-2027-chandigarh',
+    title: 'Digital Marketing Course in Chandigarh: 10 Skills That Will Get You Hired in 2027',
+    excerpt: 'Planning a Digital Marketing Course in Chandigarh? See the 2027 skills that matter: short-form video, social ads, AI tools and projects, plus how to pick an institute.',
+    category: 'Digital Marketing',
+    readTime: '20 min read',
+    date: 'December 10, 2026',
+    image: DigitalMarketingSkills2027Img,
+    tags: ['Digital Marketing Course', 'Skills 2027', 'Career Guide']
+  },
+  {
+    id: 16,
+    slug: 'website-not-ranking-chandigarh',
+    title: 'Why Your Website Isn\'t Ranking: 9 Fixes Used by the Best SEO Services in Chandigarh',
+    excerpt: 'Website live but invisible on Google? Learn the 9 technical, content and local fixes the Best SEO Services in Chandigarh use to turn a slow site into a lead source.',
+    category: 'SEO Services',
+    readTime: '18 min read',
+    date: 'December 10, 2026',
+    image: WebsiteNotRankingImg,
+    tags: ['SEO Services', 'Technical SEO', 'Website Ranking']
+  },
   {
     id: 15,
     slug: 'digital-marketing-course-chandigarh-2026',
