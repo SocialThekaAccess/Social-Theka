@@ -1,0 +1,1007 @@
+/* ═══════════════════════════════════════════════════════════════
+   SEO AGENCY ROI BLOG — "Report" design
+   Light paper layout, graph-paper hero, right sidebar, flat callouts.
+   All classes use the .roi- prefix so they never clash with the
+   other blog pages' styles.
+   ═══════════════════════════════════════════════════════════════ */
+
+.roi {
+  --roi-paper: #F5F6F8;
+  --roi-surface: #FFFFFF;
+  --roi-ink: #0F172A;
+  --roi-body: #334155;
+  --roi-muted: #64748B;
+  --roi-line: #E2E8F0;
+
+  --roi-wine: #C1121F;
+  --roi-wine-dark: #8B0D17;
+  --roi-wine-bright: #FF6B73;
+  --roi-wine-soft: #FDECEE;
+
+  --roi-amber: #92400E;
+  --roi-amber-soft: #FFF7E6;
+  --roi-amber-line: #F5B942;
+
+  --roi-green: #14532D;
+  --roi-green-soft: #ECFDF3;
+  --roi-green-line: #34A853;
+
+  --roi-max: 1100px;
+  --roi-side: 280px;
+  --roi-gap: 64px;
+
+  --roi-font-head: 'DM Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --roi-font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  background: var(--roi-paper);
+  color: var(--roi-body);
+  font-family: var(--roi-font-body);
+  font-size: 17px;
+  line-height: 1.75;
+  overflow-x: clip;
+}
+
+.roi,
+.roi *,
+.roi *::before,
+.roi *::after {
+  box-sizing: border-box;
+}
+
+.roi h1,
+.roi h2,
+.roi h3,
+.roi h4,
+.roi p,
+.roi ul,
+.roi ol {
+  margin-top: 0;
+}
+
+.roi a:focus-visible {
+  outline: 2px solid var(--roi-wine);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   HERO
+   ═══════════════════════════════════════════════════════════════ */
+
+.roi-hero {
+  position: relative;
+  background: var(--roi-surface);
+  border-bottom: 1px solid var(--roi-line);
+  padding: 80px 24px 130px;
+  overflow: hidden;
+}
+
+.roi-hero__inner {
+  position: relative;
+  max-width: var(--roi-max);
+  margin: 0 auto;
+}
+
+.roi-hero__body {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+  opacity: 0;
+  animation: roiFadeUp 0.7s ease 0.1s forwards;
+}
+
+.roi-crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 28px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.roi-crumbs__link {
+  color: var(--roi-muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.roi-crumbs__link:hover {
+  color: var(--roi-wine);
+}
+
+.roi-crumbs__sep {
+  color: #CBD5E1;
+}
+
+.roi-crumbs__current {
+  color: var(--roi-ink);
+  font-weight: 500;
+}
+
+.roi-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.roi-tag {
+  display: inline-block;
+  padding: 5px 14px;
+  background: var(--roi-wine-soft);
+  color: var(--roi-wine-dark);
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.roi-title {
+  font-family: var(--roi-font-head);
+  font-size: clamp(34px, 5vw, 56px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: var(--roi-ink);
+  margin-bottom: 24px;
+}
+
+.roi-excerpt {
+  max-width: 640px;
+  font-size: 19px;
+  line-height: 1.65;
+  color: var(--roi-body);
+  margin-bottom: 32px;
+}
+
+.roi-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+}
+
+.roi-meta__item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  line-height: 1;
+  color: var(--roi-muted);
+}
+
+.roi-meta__icon {
+  flex-shrink: 0;
+}
+
+/* ─────────────────────────────────────────────────────────────
+   Cover image card: full image, inside container, no cropping
+   Slightly overlaps the hero bottom edge
+   ───────────────────────────────────────────────────────────── */
+
+.roi-cover {
+  position: relative;
+  z-index: 2;
+  margin: -80px 0 56px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--roi-surface);
+  border: 1px solid var(--roi-line);
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.16);
+  line-height: 0;
+}
+
+.roi-cover__img {
+  display: block;
+  width: 100%;
+  height: auto;   /* aspect ratio preserved, never cropped */
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   LAYOUT — article left, sidebar right
+   ═══════════════════════════════════════════════════════════════ */
+
+.roi-body {
+  padding: 0 24px 112px;
+}
+
+.roi-body__inner {
+  max-width: var(--roi-max);
+  margin: 0 auto;
+}
+
+.roi-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--roi-side);
+  gap: var(--roi-gap);
+  align-items: stretch; /* sidebar column spans the whole article so sticky can travel */
+}
+
+.roi-main {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+}
+
+.roi-side {
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   ARTICLE — lead, sections, headings
+   ═══════════════════════════════════════════════════════════════ */
+
+.roi-lead {
+  padding-bottom: 48px;
+  border-bottom: 1px solid var(--roi-line);
+}
+
+.roi-lead p {
+  margin: 0;
+  font-family: var(--roi-font-head);
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: -0.01em;
+  color: var(--roi-ink);
+}
+
+.roi-section {
+  padding: 48px 0;
+  scroll-margin-top: 100px;
+}
+
+/* hairline between plain sections (not around framed blocks) */
+.roi-section + .roi-section:where(:not(.roi-section--panel, .roi-section--closing)) {
+  border-top: 1px solid var(--roi-line);
+}
+
+.roi-section--panel + .roi-section {
+  border-top: 0;
+}
+
+/* vertical rhythm: one rule instead of scattered margins */
+.roi-section > * {
+  margin: 0;
+}
+
+.roi-section > * + * {
+  margin-top: 18px;
+}
+
+.roi-section > :is(.roi-list, .roi-checks, .roi-steps, .roi-grid, .roi-flags, .roi-callout) {
+  margin-top: 26px;
+}
+
+.roi-section > .roi-h2 + * {
+  margin-top: 22px;
+}
+
+.roi-h2 {
+  font-family: var(--roi-font-head);
+  font-size: clamp(26px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--roi-ink);
+}
+
+/* base paragraph — zero specificity so callouts below win */
+.roi-section :where(p) {
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--roi-body);
+}
+
+.roi-section strong {
+  color: var(--roi-ink);
+  font-weight: 600;
+}
+
+/* framed sections */
+.roi-section--panel {
+  background: var(--roi-surface);
+  border: 1px solid var(--roi-line);
+  border-radius: 16px;
+  padding: 40px;
+}
+
+.roi-section--closing {
+  position: relative;
+  background: var(--roi-ink);
+  border-radius: 16px;
+  padding: 48px;
+  overflow: hidden;
+}
+
+.roi-section--closing::before {
+  content: '';
+  position: absolute;
+  top: -120px;
+  right: -80px;
+  width: 340px;
+  height: 340px;
+  background: radial-gradient(circle, rgba(193, 18, 31, 0.35) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.roi-section--closing > * {
+  position: relative;
+}
+
+.roi-section--closing .roi-h2 {
+  color: #FFFFFF;
+}
+
+.roi-section--closing p {
+  color: #CBD5E1;
+}
+
+.roi-section--closing .roi-link {
+  color: var(--roi-wine-bright);
+  text-decoration-color: rgba(255, 107, 115, 0.45);
+}
+
+.roi-section--closing .roi-link:hover {
+  color: #FFFFFF;
+  text-decoration-color: #FFFFFF;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   LISTS — ruled rows
+   ═══════════════════════════════════════════════════════════════ */
+
+.roi-list,
+.roi-checks,
+.roi-steps {
+  list-style: none;
+  padding: 0;
+  border-top: 1px solid var(--roi-line);
+}
+
+.roi-list li,
+.roi-checks li,
+.roi-steps li {
+  position: relative;
+  padding: 15px 0 15px 34px;
+  border-bottom: 1px solid var(--roi-line);
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--roi-body);
+}
+
+/* diamond-free bullet: a small square */
+.roi-list li::before {
+  content: '';
+  position: absolute;
+  left: 4px;
+  top: 1.35em;
+  width: 8px;
+  height: 8px;
+  background: var(--roi-wine);
+  border-radius: 2px;
+}
+
+.roi-checks li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  top: 17px;
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--roi-wine-soft);
+  color: var(--roi-wine);
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.roi-steps {
+  counter-reset: step;
+}
+
+.roi-steps li {
+  counter-increment: step;
+  padding-left: 52px;
+}
+
+.roi-steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 14px;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--roi-ink);
+  color: #FFFFFF;
+  border-radius: 50%;
+  font-family: var(--roi-font-head);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   CALLOUTS — flat blocks, one colour each
+   ═══════════════════════════════════════════════════════════════ */
+
+.roi-callout {
+  padding: 18px 22px;
+  border-radius: 10px;
+  font-size: 16px;
+  line-height: 1.7;
+  font-weight: 500;
+}
+
+.roi-callout--alert {
+  background: var(--roi-wine-soft);
+  border-left: 4px solid var(--roi-wine);
+  color: var(--roi-wine-dark);
+}
+
+.roi-callout--insight {
+  background: var(--roi-amber-soft);
+  border-left: 4px solid var(--roi-amber-line);
+  color: var(--roi-amber);
+}
+
+.roi-callout--note {
+  background: var(--roi-surface);
+  border: 1px solid var(--roi-line);
+  color: var(--roi-muted);
+  font-style: italic;
+}
+
+.roi-callout--key {
+  background: var(--roi-ink);
+  color: #FFFFFF;
+  padding: 22px 26px;
+  font-size: 17px;
+  border-radius: 12px;
+}
+
+.roi-callout--warning {
+  background: var(--roi-surface);
+  border: 1px solid var(--roi-wine);
+  color: var(--roi-wine-dark);
+}
+
+.roi-callout--success {
+  background: var(--roi-green-soft);
+  border-left: 4px solid var(--roi-green-line);
+  color: var(--roi-green);
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   CARDS
+   ═══════════════════════════════════════════════════════════════ */
+
+.roi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 16px;
+}
+
+.roi-card {
+  background: var(--roi-surface);
+  border: 1px solid var(--roi-line);
+  border-top: 3px solid var(--roi-wine);
+  border-radius: 14px;
+  padding: 22px 20px;
+}
+
+.roi-card__icon {
+  width: 44px;
+  height: 44px;
+  color: var(--roi-wine);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  background: var(--roi-wine-soft);
+  border-radius: 12px;
+  font-size: 22px;
+  line-height: 1;
+}
+
+.roi-card__icon svg {
+  width: 32px;
+  height: 32px;
+  stroke: currentColor;
+}
+
+.roi-card__title {
+  font-family: var(--roi-font-head);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--roi-ink);
+  margin: 0 0 6px;
+}
+
+.roi-card p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--roi-muted);
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   FLAGS — a single ruled table
+   ═══════════════════════════════════════════════════════════════ */
+
+.roi-flags {
+  background: var(--roi-surface);
+  border: 1px solid var(--roi-line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.roi-flag {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--roi-line);
+}
+
+.roi-flag:last-child {
+  border-bottom: 0;
+}
+
+.roi-flag__icon {
+  flex-shrink: 0;
+  font-size: 20px;
+  line-height: 1.6;
+  color: #c1121f;
+}
+
+.roi-flag__icon svg {
+  width: 20px;
+  height: 20px;
+  stroke: currentColor;
+}
+
+.roi-flag__text {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--roi-body);
+  padding-top: 1px;
+}
+
+.roi-flag__text strong {
+  color: var(--roi-wine-dark);
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   LINKS + CTA
+   ═══════════════════════════════════════════════════════════════ */
+
+.roi-link {
+  color: var(--roi-wine);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: rgba(193, 18, 31, 0.35);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.roi-link:hover {
+  color: var(--roi-wine-dark);
+  text-decoration-color: currentColor;
+}
+
+.roi-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  margin-top: 24px;
+  padding: 40px 48px;
+  background: var(--roi-wine);
+  border-radius: 16px;
+}
+
+.roi-cta__copy {
+  min-width: 0;
+}
+
+.roi-cta__title {
+  font-family: var(--roi-font-head);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: #FFFFFF;
+  margin: 0 0 8px;
+}
+
+.roi-cta__text {
+  max-width: 440px;
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.roi-cta__btn {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 28px;
+  background: #FFFFFF;
+  color: var(--roi-wine-dark);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  border-radius: 999px;
+  transition: background 0.2s ease, gap 0.2s ease;
+}
+
+.roi-cta__btn:hover {
+  background: var(--roi-wine-soft);
+  gap: 16px;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   SIDEBAR
+   ═══════════════════════════════════════════════════════════════ */
+
+.roi-side__sticky {
+  position: sticky;
+  top: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-height: calc(100vh - 124px);
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+
+.roi-side__sticky::-webkit-scrollbar {
+  display: none;
+}
+
+.roi-box {
+  background: var(--roi-surface);
+  border: 1px solid var(--roi-line);
+  border-radius: 14px;
+  padding: 22px 20px;
+}
+
+.roi-box--dark {
+  background: var(--roi-ink);
+  border-color: var(--roi-ink);
+}
+
+.roi-box__title {
+  font-family: var(--roi-font-head);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--roi-ink);
+  margin: 0 0 14px;
+}
+
+.roi-box--dark .roi-box__title {
+  color: #FFFFFF;
+}
+
+/* TOC with a vertical rail */
+.roi-toc {
+  display: flex;
+  flex-direction: column;
+  border-left: 2px solid var(--roi-line);
+}
+
+.roi-toc__link {
+  display: block;
+  margin-left: -2px;
+  padding: 8px 0 8px 16px;
+  border-left: 2px solid transparent;
+  font-size: 14.5px;
+  line-height: 1.4;
+  color: var(--roi-muted);
+  text-decoration: none;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.roi-toc__link:hover {
+  color: var(--roi-ink);
+}
+
+.roi-toc__link.is-active {
+  color: var(--roi-wine);
+  border-left-color: var(--roi-wine);
+  font-weight: 600;
+}
+
+/* Services */
+.roi-services {
+  display: flex;
+  flex-direction: column;
+}
+
+.roi-service {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 0;
+  border-top: 1px solid var(--roi-line);
+  text-decoration: none;
+}
+
+.roi-service:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.roi-service:last-child {
+  padding-bottom: 0;
+}
+
+.roi-service__icon {
+  flex-shrink: 0;
+  width: 40px;
+  color: var(--roi-wine);
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--roi-wine-soft);
+  border-radius: 10px;
+  font-size: 19px;
+  line-height: 1;
+}
+
+.roi-service__icon svg {
+  width: 24px;
+  height: 24px;
+  stroke: currentColor;
+}
+
+.roi-service__name {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--roi-ink);
+  transition: color 0.2s ease;
+}
+
+.roi-service:hover .roi-service__name {
+  color: var(--roi-wine);
+}
+
+.roi-service__desc {
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--roi-muted);
+}
+
+/* Stats */
+.roi-stats {
+  display: flex;
+  flex-direction: column;
+}
+
+.roi-stat {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.roi-stat:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.roi-stat:last-child {
+  padding-bottom: 0;
+}
+
+.roi-stat__value {
+  font-family: var(--roi-font-head);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #FFFFFF;
+  font-variant-numeric: tabular-nums;
+}
+
+.roi-stat__label {
+  font-size: 13.5px;
+  line-height: 1.3;
+  color: #94A3B8;
+  text-align: right;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   MOTION
+   ═══════════════════════════════════════════════════════════════ */
+
+@keyframes roiFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .roi-hero__body {
+    opacity: 1;
+    animation: none;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   RESPONSIVE
+   ═══════════════════════════════════════════════════════════════ */
+
+@media (max-width: 1024px) {
+  .roi {
+    --roi-gap: 48px;
+  }
+
+  .roi-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .roi-main {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  /* sidebar drops below the article */
+  .roi-side {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .roi-side__sticky {
+    position: static;
+    max-height: none;
+    overflow: visible;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .roi {
+    font-size: 16px;
+  }
+
+  .roi-hero {
+    padding: 64px 20px 100px;
+  }
+
+  .roi-excerpt {
+    font-size: 17px;
+  }
+
+  .roi-cover {
+    margin: -56px 0 36px;
+    border-radius: 14px;
+  }
+
+  .roi-body {
+    padding: 0 16px 72px;
+  }
+
+  .roi-lead {
+    padding-bottom: 36px;
+  }
+
+  .roi-lead p {
+    font-size: 19px;
+  }
+
+  .roi-section {
+    padding: 38px 0;
+  }
+
+  .roi-section :where(p),
+  .roi-list li,
+  .roi-checks li,
+  .roi-steps li {
+    font-size: 16px;
+  }
+
+  .roi-section--panel {
+    padding: 28px 20px;
+  }
+
+  .roi-section--closing {
+    padding: 34px 24px;
+  }
+
+  .roi-cta {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+    padding: 32px 24px;
+  }
+
+  .roi-cta__title {
+    font-size: 23px;
+  }
+
+  .roi-cta__btn {
+    width: 100%;
+  }
+
+  .roi-side__sticky {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .roi-meta {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .roi-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .roi-callout--key {
+    padding: 20px 20px;
+  }
+}
+
+/* no cover image: hero needs less bottom space, content needs a top gap */
+.roi:not(.roi--has-cover) .roi-hero {
+  padding-bottom: 64px;
+}
+
+.roi:not(.roi--has-cover) .roi-body {
+  padding-top: 56px;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   PRINT
+   ═══════════════════════════════════════════════════════════════ */
+
+@media print {
+  .roi-side,
+  .roi-cta {
+    display: none;
+  }
+
+  .roi-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .roi-main {
+    grid-column: 1;
+  }
+
+  .roi-hero__body {
+    opacity: 1;
+    animation: none;
+  }
+}

@@ -8,6 +8,7 @@ import SEOFirst90DaysImg from '../../assets/SEO Agency in Chandigarh_ First 90 D
 import TopSEOAgencyImg from '../../assets/Top SEO Agency in Chandigarh.png';
 import SEOHiringGuideImg from '../../assets/SEO Agency Hiring Guide in Chandigarh.png';
 import LeadFunnelImg from '../../assets/Best Digital Marketing Agency in Chandigarh Build a Lead Funnel.png';
+import SocialMediaAgencyIndiaImg from '../../assets/Best Social Media Agency in India A Practical Playbook for Brands That Want Real Growth.png';
 import SocialMediaImg from '../../assets/Best Seo Agency in Chandigarh.png';
 import DigitalMarketingCareersImg from '../../assets/Digital Marketing Careers in Chandigarh.png';
 import WebDevelopmentBannerImg from '../../assets/Best Website Development Company in Chandigarh for Growth.png';
@@ -22,6 +23,28 @@ import WebsiteNotRankingImg from '../../assets/Why Your Website Isn\'t Ranking 9
 import DigitalMarketingSkills2027Img from '../../assets/Digital Marketing Course in Chandigarh.png';
 
 const blogPosts = [
+  {
+    id: 19,
+    slug: 'social-media-agency-india',
+    title: 'Best Social Media Agency in India: A Practical Playbook for Brands That Want Real Growth',
+    excerpt: 'Want social media that drives sales, not just likes? Discover how to pick the best social media agency in India and build a content plan that grows your brand fast.',
+    category: 'Social Media',
+    readTime: '14 min read',
+    date: 'December 17, 2026',
+    image: SocialMediaAgencyIndiaImg,
+    tags: ['Social Media Agency', 'Brand Growth', 'Content Strategy']
+  },
+  {
+    id: 18,
+    slug: 'seo-agency-roi',
+    title: 'SEO Agency in Chandigarh: How to Measure Real ROI From Your Search Campaigns',
+    excerpt: 'Learn how to judge an SEO agency in Chandigarh by real results. Discover the metrics, reports and questions that show whether your search investment is paying off.',
+    category: 'SEO Agency',
+    readTime: '12 min read',
+    date: 'December 17, 2026',
+    image: BestSEOServicesImg,
+    tags: ['SEO ROI', 'Metrics', 'Analytics']
+  },
   {
     id: 17,
     slug: 'digital-marketing-skills-2027-chandigarh',
