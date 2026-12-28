@@ -32,6 +32,8 @@ const WebsiteNotRanking = lazy(() => import('./Pages/Blog/WebsiteNotRanking'))
 const DigitalMarketingSkills2027 = lazy(() => import('./Pages/Blog/DigitalMarketingSkills2027'))
 const SEOAgencyROI = lazy(() => import('./Pages/Blog/SEOAgencyROI'))
 const SocialMediaAgencyIndia = lazy(() => import('./Pages/Blog/SocialMediaAgencyIndia'))
+const AIOverviewsSEOGuide = lazy(() => import('./Pages/Blog/AIOverviewsSEOGuide'))
+const SocialMediaLikesToEnquiries = lazy(() => import('./Pages/Blog/SocialMediaLikesToEnquiries'))
 const NotFound = lazy(() => import('./Pages/NotFound/NotFound'))
 
 function ScrollToTopOnRouteChange() {
@@ -80,6 +82,8 @@ function App() {
           <Route path="/blog/digital-marketing-skills-2027-chandigarh" element={<DigitalMarketingSkills2027 />} />
           <Route path="/blog/seo-agency-roi" element={<SEOAgencyROI />} />
           <Route path="/blog/social-media-agency-india" element={<SocialMediaAgencyIndia />} />
+          <Route path="/blog/ai-overviews-seo-guide-tricity" element={<AIOverviewsSEOGuide />} />
+          <Route path="/blog/social-media-likes-to-enquiries" element={<SocialMediaLikesToEnquiries />} />
           {/* 404 Catch-all Route - Must be last */}
           <Route path="*" element={<NotFound />} />
         </Routes>

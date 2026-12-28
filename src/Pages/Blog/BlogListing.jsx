@@ -18,11 +18,35 @@ import BestSocialMediaServicesImg from '../../assets/Best Social Media Marketing
 import BestSEOServicesImg from '../../assets/Best SEO Services in Chandigarh for Sustainable Business Growth.png';
 import WhatsAppSchedulingImg from '../../assets/WhatsAppschedulingBlog.png';
 import BestSEOAgencyImg from '../../assets/Best SEO Agency in Chandigarh What Google\'s 2026 AI Search Guide Means for Your Website.png';
+import AIOverviewsImg from '../../assets/How the Best SEO Agency in Chandigarh Helps Your Business Stay Visible in AI Search.png';
+import SocialMediaLikesImg from '../../assets/How a Social Media Marketing Agency in Chandigarh Turns Followers Into Paying Customers.png';
 import DigitalMarketingCareers2026Img from '../../assets/Digital Marketing Course in Chandigarh A 2026 Learner\'s Guide to Skills, Short-Form Video and Real Projects.png';
 import WebsiteNotRankingImg from '../../assets/Why Your Website Isn\'t Ranking 9 Fixes Used by the Best SEO Services in Chandigarh.png';
 import DigitalMarketingSkills2027Img from '../../assets/Digital Marketing Course in Chandigarh.png';
 
 const blogPosts = [
+  {
+    id: 21,
+    slug: 'social-media-likes-to-enquiries',
+    title: 'How a Social Media Marketing Agency in Chandigarh Turns Followers Into Paying Customers',
+    excerpt: 'Likes do not pay the bills. Learn how to plan posts, reels, replies and ads that bring genuine enquiries, and which numbers to check before spending more money.',
+    category: 'Social Media',
+    readTime: '17 min read',
+    date: 'December 28, 2026',
+    image: SocialMediaLikesImg,
+    tags: ['Social Media Marketing', 'Lead Generation', 'Business Growth']
+  },
+  {
+    id: 20,
+    slug: 'ai-overviews-seo-guide-tricity',
+    title: 'AI Overviews and Your Website, an SEO Guide for Tricity Firms',
+    excerpt: 'AI answers are changing how buyers search. See what Chandigarh businesses should fix on their websites, what to measure and how to choose SEO help that fits them.',
+    category: 'SEO Guide',
+    readTime: '16 min read',
+    date: 'December 28, 2026',
+    image: AIOverviewsImg,
+    tags: ['AI Search', 'SEO Strategy', 'Local Business']
+  },
   {
     id: 19,
     slug: 'social-media-agency-india',
