@@ -82,7 +82,7 @@ const AIOverviewsSEOGuide = () => {
                 className="blog-cover__img"
                 src={AIOverviewsImg}
                 alt="AI Overviews and Your Website SEO Guide"
-                loading="eager"
+                loading="lazy"
               />
             </figure>
 

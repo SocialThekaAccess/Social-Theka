@@ -63,7 +63,7 @@ const SocialMediaLikesToEnquiries = () => {
         <section className="blog-content">
           <div className="blog-content__container">
             <figure className="blog-cover">
-              <img className="blog-cover__img" src={SocialMediaLikesImg} alt="Turn Social Media Likes Into Real Business Enquiries" loading="eager" />
+              <img className="blog-cover__img" src={SocialMediaLikesImg} alt="Turn Social Media Likes Into Real Business Enquiries" loading="lazy" />
             </figure>
 
             <div className="blog-content__wrapper">
