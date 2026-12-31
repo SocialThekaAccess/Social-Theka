@@ -23,8 +23,31 @@ import SocialMediaLikesImg from '../../assets/How a Social Media Marketing Agenc
 import DigitalMarketingCareers2026Img from '../../assets/Digital Marketing Course in Chandigarh A 2026 Learner\'s Guide to Skills, Short-Form Video and Real Projects.png';
 import WebsiteNotRankingImg from '../../assets/Why Your Website Isn\'t Ranking 9 Fixes Used by the Best SEO Services in Chandigarh.png';
 import DigitalMarketingSkills2027Img from '../../assets/Digital Marketing Course in Chandigarh.png';
+import SEOAgencyBuyersChecklistImg from '../../assets/How to check a proposal before you hire an SEO Agency in Chandigarh.png';
 
 const blogPosts = [
+  {
+    id: 23,
+    slug: 'learn-or-outsource-digital-marketing',
+    title: 'What to learn and what to outsource before you join a digital marketing course in Chandigarh',
+    excerpt: 'Should you take a digital marketing course in Chandigarh or hire a web team first? Compare skills, costs in time and website checks, then follow a simple 90-day plan.',
+    category: 'Digital Marketing',
+    readTime: '14 min read',
+    date: 'December 31, 2026',
+    image: DigitalMarketingCareersImg,
+    tags: ['Digital Marketing Course', 'Web Development', 'Strategy']
+  },
+  {
+    id: 22,
+    slug: 'seo-agency-buyers-checklist',
+    title: 'How to check a proposal before you hire an SEO Agency in Chandigarh',
+    excerpt: 'Comparing quotes from an SEO Agency in Chandigarh? Use this buyer\'s checklist to test deliverables, reports, local SEO plans and contract terms before you pay anyone.',
+    category: 'SEO Agency',
+    readTime: '12 min read',
+    date: 'December 31, 2026',
+    image: SEOAgencyBuyersChecklistImg,
+    tags: ['SEO Agency', 'Buyer Guide', 'Local SEO']
+  },
   {
     id: 21,
     slug: 'social-media-likes-to-enquiries',
